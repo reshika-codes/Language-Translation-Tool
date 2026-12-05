@@ -86,8 +86,8 @@ if st.button("🌐 Translate", use_container_width=True):
 
     else:
         try:
-            access_key_id = os.getenv("LARA_ACCESS_KEY_ID")
-            access_key_secret = os.getenv("LARA_ACCESS_KEY_SECRET")
+            access_key_id = st.secrets["LARA_ACCESS_KEY_ID"]
+            access_key_secret = st.secrets["LARA_ACCESS_KEY_SECRET"]
 
             if not access_key_id or not access_key_secret:
                 st.error("API credentials are missing. Please configure them.")
