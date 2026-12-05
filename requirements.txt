@@ -1,4 +1,4 @@
+streamlit
 lara-sdk
 python-dotenv
-gTTs
-pygame-ce
+gTTS
