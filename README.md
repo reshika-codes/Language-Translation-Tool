@@ -1,56 +1,73 @@
-Language Translation Tool
+  Language Translation Tool
 
-Project Overview
+1. Project Overview
 
-The Language Translation Tool is a Python desktop application developed using Tkinter. It allows users to translate text between multiple languages and listen to the translated text through audio playback.
+The Language Translation Tool is a web-based application developed using Python and Streamlit. It allows users to translate text between multiple languages and listen to the translated text through audio playback.
 
-Features
+2. Features
 
-- Text translation using Lara Translate API
-- Multiple language options
-- Simple and user-friendly interface
-- Copy translated text
-- Text-to-speech functionality
-- Audio playback within the application
-- Stop audio option
+- Supports 12 different languages.
+- Translates text from one language to another.
+- Provides audio playback for translated text.
+- Simple and user-friendly interface.
+- Displays translation results instantly.
 
-Technologies Used
+3. Technologies Used
 
 - Python
-- Tkinter
-- Lara Translate API
-- gTTS
-- Pygame CE
+- Streamlit
+- Lara Translate SDK
+- Google Text-to-Speech (gTTS)
+- python-dotenv
+- GitHub
 
-Installation
+4. Installation
 
-1. Install Python.
+- Install Python on your system.
+- Clone or download the GitHub repository.
+- Install the required libraries using:
 
-2. Download or clone this repository.
+pip install -r requirements.txt
 
-3. Install the required packages:
-   
-   "pip install -r requirements.txt"
+- Create a ".env" file and configure your Lara API credentials.
+- Run the application using:
 
-4. Create a ".env" file in the project folder.
+streamlit run app.py
 
-5. Add your own Lara API credentials:
-   
-   "LARA_ACCESS_KEY_ID=your_access_key"
-   
-   "LARA_ACCESS_KEY_SECRET=your_secret_key"
+5. Project Structure
 
-6. Run the application:
-   
-   "python app.py"
+Language-Translation-Tool/
+-  app.py
+-  requirements.txt
+-  README.md
+- .gitignore
 
-Project Structure
+- "app.py" – Main application code.
+- "requirements.txt" – Required libraries.
+- "README.md" – Project documentation.
+- ".gitignore" – Excludes private files.
 
-- "app.py" – Main application
-- "requirements.txt" – Required Python packages
-- ".gitignore" – Files excluded from GitHub
-- ".env" – Private API credentials (not uploaded)
+6. Application Workflow
 
-Conclusion
+- Select the source and target languages.
+- Enter the text.
+- Click Translate.
+- View the translated result.
+- Click Listen to Translation to play the audio.
 
-This project provides a simple way to translate text and listen to translations using a Python-based desktop application.
+7. Future Enhancements
+
+- Add more languages.
+- Introduce voice input.
+- Maintain translation history.
+- Support audio downloads.
+
+8. Conclusion
+
+The Language Translation Tool makes communication easier by providing text translation and audio playback in a single web application. This project demonstrates the practical use of Python, API integration, and web development.
+
+9. Project Information
+
+- Project: Language Translation Tool
+- Category: Internship Project
+- Platform: Python and Streamlit
